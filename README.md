@@ -33,8 +33,8 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 
 ## Business and landing pages
 
-- [Bramblecut](https://github.com/dreamr-design/farm-csa-gatsby) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
-- [Brasswick](https://github.com/dreamr-design/coffee-roaster-gatsby) - A specialty coffee roaster.
+- [Bramblecut](https://github.com/dreamr-design/bramblecut-gatsby) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
+- [Brasswick](https://github.com/dreamr-design/brasswick-gatsby) - A specialty coffee roaster.
 - [Gatsby Starter Henlo](https://github.com/clean-commit/gatsby-starter-henlo) - Marketing site built from content blocks in Decap CMS, with a form builder for editors.
 - [Holo](https://github.com/lilxyzz/holo-theme) - Small site with home, about, gallery, blog and contact pages, on Tailwind CSS and Decap CMS.
 
