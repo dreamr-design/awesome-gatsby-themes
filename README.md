@@ -37,6 +37,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Brasswick](https://github.com/dreamr-design/brasswick-gatsby) - A specialty coffee roaster.
 - [Gatsby Starter Henlo](https://github.com/clean-commit/gatsby-starter-henlo) - Marketing site built from content blocks in Decap CMS, with a form builder for editors.
 - [Holo](https://github.com/lilxyzz/holo-theme) - Small site with home, about, gallery, blog and contact pages, on Tailwind CSS and Decap CMS.
+- [Merrow](https://github.com/dreamr-design/merrow-gatsby) - A luxury real estate brokerage: listings, services, fees.
 
 ## Portfolios and resumes
 
@@ -46,7 +47,9 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 
 ## Shops
 
+- [Anther](https://github.com/dreamr-design/anther-gatsby) - An editorial flower studio: weekly subscriptions, events, and workshops.
 - [Electra](https://github.com/imranhsayed/gatsby-woocommerce-themes) - Storefront for a WooCommerce backend, with product search, customer accounts and checkout.
+- [Sublevel](https://github.com/dreamr-design/sublevel-gatsby) - A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple.
 
 <!-- awesome:footer -->
 ## Contributing
