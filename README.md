@@ -38,6 +38,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Gatsby Starter Henlo](https://github.com/clean-commit/gatsby-starter-henlo) - Marketing site built from content blocks in Decap CMS, with a form builder for editors.
 - [Holo](https://github.com/lilxyzz/holo-theme) - Small site with home, about, gallery, blog and contact pages, on Tailwind CSS and Decap CMS.
 - [Merrow](https://github.com/dreamr-design/merrow-gatsby) - A luxury real estate brokerage: listings, services, fees.
+- [Otterlight](https://github.com/dreamr-design/otterlight-gatsby) - A modern dental clinic: calm, friendly, treatment plans.
 
 ## Portfolios and resumes
 
